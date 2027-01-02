@@ -1,22 +1,23 @@
 # Prompt Hub
 
-共 38 条提示词，包含 [AIHOT 的 28 条中文提示词](https://aihot.news/prompts)和 [Poteto 精选的 10 条中英双语提示词](https://ruisu.dev/poteto/)。在 Nowli 中可以按分组和标签查找，填写变量后插入草稿。
+共 39 条提示词，包含 [AIHOT 的 28 条中文提示词](https://aihot.news/prompts)、[Poteto 精选的 10 条中英双语提示词](https://ruisu.dev/poteto/)和 [Grok 5 性能优化双语提示词](prompts/Coding/grok-5-performance.md)。在 Nowli 中可以按分组和标签查找，填写变量后插入草稿。
 
-[学习（5）](#学习) · [思辨（9）](#思辨) · [认识自己（3）](#认识自己) · [Coding（17）](#coding) · [AI 协作（4）](#ai-协作)
+[学习（5）](#学习) · [思辨（9）](#思辨) · [认识自己（3）](#认识自己) · [Coding（18）](#coding) · [AI 协作（4）](#ai-协作)
 
 ## 接入 Nowli
 
 1. 打开 **设置 → Prompt Hub → 管理来源 → 添加来源**，选择 GitHub。
 2. 仓库填 `rockybean/prompt-hub`，分支填 `main`，子目录填 `prompts`。
-3. 扫描后核对五个分组和 38 条提示词，确认添加。
+3. 扫描后核对五个分组和 39 条提示词，确认添加。
 
 在聊天输入框打开 Prompt Hub，选中提示词后按需填空。例如选择 [把一切优化 100 倍](prompts/Coding/100x.md)，在「目标能力」里填写「并发处理」。插入后可在草稿中修改。要长期保存自己的版本，请先复制到工作区。
 
 ## 收录约定
 
 - 每条提示词对应一个 Markdown 文件。目录决定分组，`labels` 记录用途和方法，`source` 指向对应条目。说明和填空提示放在 `description`，不会插入草稿。
-- **AIHOT** 收录数字生命卡兹克的中文原文，仅将填空转换为 `{{变量名}}`。
-- **Poteto** 选自 Rui Su 根据 Lauren Tan（@poteto）的分享整理的 [The @poteto prompt book](https://ruisu.dev/poteto/)。中文为本库翻译，英文保留页面的 **Copy prompt** 版本，仅转换填空。在 Nowli 预览中可切换语言，同一条提示词只计一次。
+- **AIHOT 提示词合集** 收录数字生命卡兹克的中文原文，仅将填空转换为 `{{变量名}}`。
+- **Poteto 精选** 选自 Rui Su 根据 Lauren Tan（@poteto）的分享整理的 [The @poteto prompt book](https://ruisu.dev/poteto/)。中文为本库翻译，英文保留页面的 **Copy prompt** 版本，仅转换填空。在 Nowli 预览中可切换语言，同一条提示词只计一次。
+- **Grok 5 性能优化** 收录 @poteto 原帖的两段英文指令，中文采用 AIHOT 译文。
 - 表格中「—」表示没有填空。双语条目的填空按「中文 / 英文」列出，出处编号可直达对应的英文条目。
 
 ## 学习
@@ -72,6 +73,7 @@
 | [让错误从根本上无法发生](prompts/Coding/prevent-by-design.md) | 架构设计、错误预防、工程规范 | — | [L52](https://ruisu.dev/poteto/#L52) |
 | [把模糊反馈变成可复现的 Bug](prompts/Coding/triage-a-bug.md) | 故障排查、问题复现、用户反馈 | 讨论串 / thread | [L33](https://ruisu.dev/poteto/#L33) |
 | [连续失败后，检查共同假设](prompts/Coding/shared-assumption.md) | 故障排查、前提检验、实验设计 | — | [L61](https://ruisu.dev/poteto/#L61) |
+| [Grok 5 性能优化：让热路径逼近硬件极限](prompts/Coding/grok-5-performance.md) | 性能优化、根因分析、基准测试 | — | [AIHOT](https://aihot.news/items/d19umufidanxconeejp7ooio4) · [@poteto](https://x.com/poteto/status/2139142978375463208) |
 
 ## AI 协作
 
